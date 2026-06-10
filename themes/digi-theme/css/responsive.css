@@ -1,0 +1,322 @@
+@media only screen and (max-width: 1440px) {
+	svg.darkBlue-rectangleShape {max-height: 190px;}
+
+	.ourBestServices-box {padding: 25px;}	
+	.latestBlogNews-contBox {padding: 25px;}
+
+	.page-HD {color: #1D3444; font-size: 62px; line-height: 70px;}
+	.footer-wrapper:before {width: 30px;}
+	.footer-wrapper:after { width: 30px; height: 230px;}
+}
+
+@media only screen and (max-width: 1300px) {
+	.home-topRigth-section {padding-right: 50px;}	
+
+	/* Home Case Studies Section */
+	.homeCaseStudies-row {margin-left: -15px; margin-right: -15px;}
+	.homeCaseStudies-col {padding-left: 15px; padding-right: 15px;}
+
+	.footer-wrapper:before {height: 55px;}
+	.footer-wrapper:after {top: 20px; height: 85px;}
+
+	/* About Us Page */
+	.whyChooseUs-imageBox:after {bottom: -12px; right: -12px;}
+}
+
+@media only screen and (max-width: 1199px) { 
+
+	.midSection {padding-top: 62px;}
+	.ptb-100 {padding-top: 70px; padding-bottom: 70px;}
+	.section-HD {font-size: 38px; line-height: 48px;}
+
+	/*	Header Section */
+	.header-logoBox {flex: 0 0 160px; max-width: 160px;}
+	.header-logoWrap a {padding: 18px 0px; font-size: 18px;}
+	.header-menuBox {flex: 0 0 calc(100% - 160px); max-width: calc(100% - 160px);}
+	.header-menuInner {flex: 0 0 calc(100% - 160px); max-width: calc(100% - 160px);} 
+	.header-menuInner ul li a {font-size: 14px; line-height: 24px;}
+	.requestQuotNav {flex: 0 0 160px; max-width: 160px; padding-left: 10px;}
+	.requestQuotNav a {font-size: 14px; line-height: 14px; padding: 10px 15px;}
+
+	/* Home Top Section	*/
+	.home-topSection-HD {font-size: 54px; line-height: 62px;}
+	.see-servicesSec {padding-top: 22px; padding-bottom: 36px;}
+	.home-topSection-content {font-size: 16px; line-height: 26px;}
+	.workedWith-txt {font-size: 16px;}
+
+	/*	We WorkMore List Section */
+	.weWorkMore-listWrapper ul {gap: 15px;}
+	.weWorkMore-imageBox {margin-bottom: 15px;}
+	.title-HD {font-size: 18px; line-height: 28px;}
+	.weWorkMore-listWrapper ul li .content-box {margin-top: 10px; margin-bottom: 10px;}
+	.content-box, .learnMore-txt {font-size: 14px; line-height: 26px;}
+
+	/* Our Best Services Section */
+	.ourBestServices-topLeftBox .section-HD {font-size: 28px; line-height: 38px;}
+	.ourBestServices-topRightBox {font-size: 16px; line-height: 26px;}
+	.ourBestServices-boxListWrap {gap: 15px;}
+	.ourBestServices-box .title-HD {margin: 15px 0px 5px;}
+	.ourBestServices-box {margin-bottom: 10px;}
+	.ourBestServices-box:last-child {margin-bottom: 0px;}
+
+	/* Years of Experience Section */
+	.awardsNo-list {margin-top: 35px;}
+	.awardsNo-list h3 {font-size: 26px; line-height: 36px;}
+	.awardsNo-list h4 {font-size: 18px; line-height: 28px;}
+	.awardsNo-list p {font-size: 14px; line-height: 24px;}
+
+	/* Home Our Case Studies Section */
+	.homeOurClientsSay-itemBox {margin-bottom: 10px;}
+	.homeClient-infoBox {margin-top: 15px;}
+	.homeClinetImageBox {width: 35px; height: 35px;}
+	.homeClient-infoBox .content-box {flex: 0 0 calc(100% - 35px); max-width: calc(100% - 35px);}
+
+	/* Footer Section */ 
+	.footer-logo {font-size: 18px; line-height: 22px;}
+	.footer-logo2 {font-size: 28px; line-height: 38px;}
+	.footer-title {font-size: 16px; margin-bottom: 20px;}
+	.footer-wrapper ul li {margin-bottom: 10px;}
+	.footer-wrapper ul li a {font-size: 14px; line-height: 20px;}
+	.footer-newsletter-formBox .form-control {font-size: 14px; padding: 9px 20px;}
+	.footer-subscribeBtn {font-size: 14px; line-height: 24px; padding: 5px 22px;}
+	.footer-copyright, .footer-copyright a {font-size: 14px; line-height: 20px;}
+	.footer-bottomNav a {font-size: 14px; line-height: 20px; margin-left: 10px;}
+
+	/* Services Page */
+	.servicesList-boxes {gap: 20px; margin-top: 30px;}
+	.services-title {font-size: 28px; line-height: 46px;}
+	.servies-contBox {font-size: 14px; line-height: 24px; margin-bottom: 15px;}
+	.servicesList-box:nth-child(odd) .services-imageBox:before {left: -12px; width: 40px; height: 40px; border-radius: 8px;}
+	.servicesList-box:nth-child(even) .services-imageBox:before {right: -12px; width: 40px; height: 40px; border-radius: 8px;}
+	.whyHireUs-imageBox {padding-right: 0px;}
+
+	/* Blog Listing Page */
+	.blogPost-infoBox {font-size: 14px; line-height: 24px;}
+	.blogPostListBoxes {gap: 25px;}
+	.blogDetails-boxes .page-HD {font-size: 45px; line-height: 55px;}
+	.blogDetailsPage-wrpper .title-HD {font-size: 18px; margin-bottom: 10px;}
+
+	.relatedBlog-imageBox {width: 70px; height: 70px;}
+	.relatedBlog .relatedBlog-title {flex: 0 0 calc(100% - 70px); max-width: calc(100% - 70px);}
+	.relatedBlog .relatedBlog-title {font-size: 14px; line-height: 24px; padding-left: 10px;}
+
+	/* Location Page Style */
+	.getInTouch-formBox .form-control {font-size: 14px; padding: 9px 20px;}
+	.getInTouch-formBox textarea.form-control {height: 90px;}
+
+	.contactUsPage-wrpper .section-HD {margin-bottom: 10px;}
+	.contactUsPage-wrpper .getInTouch-formBox {margin-top: 25px;}
+	.addressContactNo-boxes ul {margin-bottom: 70px; gap: 20px;}
+	.addressContactNo-boxes ul li, 
+	.addressContactNo-boxes ul li a {font-size: 14px; line-height: 24px;}
+	.addressContactNo-boxes ul li h3 {font-size: 21px; line-height: 30px;}
+
+
+	/* Privacy Policy Page */ 
+	.page-HD {font-size: 54px; line-height: 64px;}
+	.contentPage-inner h2 {font-size: 18px; line-height: 28px; margin-bottom: 10px;}
+
+}
+
+@media only screen and (max-width: 991px) {
+	
+	/*	Header Section */
+	.hamburger-menu {display: flex;}
+	.header-menuBox {display: block; flex: 0 0 100%; max-width: 100%; justify-content: flex-start; align-items: normal; padding-left: 0px; background: #f9f9f9; border-right: 1px solid #ccc; position: fixed; width: 250px; height: calc(100vh - 57px); top: 62px; left: -250px; transition: left 0.4s ease; overflow-y: auto; z-index: 11;}
+	.header-menuBox.show {left: 0px;}
+	.header-menuInner {flex: 0 0 100%; max-width: 100%; text-align: left;}
+	.requestQuotNav {flex: 0 0 100%; max-width: 100%; padding-left: 15px; padding-right: 15px; margin-top: 25px;}
+	.header-menuInner ul li {display: block; position: relative;}
+	.header-menuInner ul li a {display: block; padding: 10px 15px; border-bottom: 1px solid #ccc;}
+
+	/* Home Top Section	*/
+	.home-topSection-inner {align-items: flex-end;}
+	.home-topSection-HD {font-size: 45px; line-height: 55px;}
+	.home-topLeft-section {padding-right: 50px; padding-top: 30px; padding-bottom: 30px;}
+	.home-topRigth-section {padding-left: 0px; padding-right: 30px;}
+	svg.darkBlue-rectangleShape {max-height: 130px;}
+	.home-topSection-content {font-size: 14px; line-height: 24px;}
+	.orange-btn {font-size: 14px; line-height: 14px; padding: 10px 15px;}
+	.seeAllServices-btn {font-size: 14px; margin-left: 20px;}
+	.workedWith-txt {font-size: 14px;}
+
+	.ptb-100 {padding-top: 50px; padding-bottom: 50px;}
+	.section-HD {font-size: 35px; line-height: 45px;}
+	.weWorkMore-imageBox {width: 100%; height: 188px;}
+
+	/* Our Best Services Section */
+	.ourBestServices-topLeftBox .section-HD {font-size: 24px; line-height: 34px;}
+	.ourBestServices-topRightBox {font-size: 14px; line-height: 24px;}
+
+	/* Our Successful Project Section */
+	.startProjBtn a {font-size: 14px; line-height: 24px; padding: 8px 25px;}
+
+	/* Footer Section */
+	.footer-col:first-child {flex: 0 0 100%; max-width: 100%; margin-bottom: 35px;}
+	.footer-logo {margin-bottom: 10px;}
+	.footer-col {flex: 0 0 50%; max-width: 50%;}
+
+	/* About Us page */
+	.page-title {font-size: 25px;}
+	.innerPageTop-leftBox .page-HD {font-size: 40px; line-height: 50px;}
+
+	/* Privacy Policy Page */ 
+	.innerPageTop-section {padding-top: 50px; padding-bottom: 50px;}
+	.page-HD {font-size: 45px; line-height: 54px; margin-bottom: 10px;}
+	.lastModificDate {margin-bottom: 20px;}
+
+	.sub-HD {font-size: 25px;}
+	.blogDetails-boxes .page-HD {font-size: 35px; line-height: 45px;}
+}
+
+@media only screen and (max-width: 767px) {
+	.desktop_view {display: none !important;}
+
+	/* Home Top Section	*/
+	.home-topLeft-section {flex: 0 0 100%; max-width: 100%; padding-right: 0px;}
+	.home-topRigth-section {flex: 0 0 100%; max-width: 100%; padding-right: 30px; padding-left: 30px;}
+	.home-topRigth-imageBox {width: 100%; max-width: 468px; margin: auto;}
+	.home-topRigth-imageIn {text-align: center;}
+	svg.lightBlue-rectangleShape {left: -10px; max-height: 350px;}
+	svg.darkBlue-rectangleShape {max-height: 220px; right: -20px;}
+
+	.ptb-100 {padding-top: 35px; padding-bottom: 35px;}
+	.section-HD {font-size: 28px; line-height: 38px;}
+
+	.weWorkMore-imageBox {height: 140px;}
+
+	/* Our Best Services Section */
+	.ourBestServices-topLeftBox {flex: 0 0 100%; max-width: 100%; margin-bottom: 15px;}
+	.ourBestServices-topRightBox {flex: 0 0 100%; max-width: 100%;}
+	.ourBestServices-boxListWrap {grid-template-columns: repeat(2, 1fr);}
+	.ourBestServices-box {padding: 15px;}	
+
+	/* Years of Experience Section */
+	.yearOfExp-leftCol {flex: 0 0 100%; max-width: 100%;}
+	.awardsNo-list {margin-top: 25px;}
+	.awardsNo-list h3 {font-size: 21px; line-height: 31px;}
+	.awardsNo-list h4 {font-size: 16px; line-height: 26px;}
+	.yearOfExp-rightCol {flex: 0 0 100%; max-width: 100%; padding-left: 15px; margin-top: 35px;}
+	.yearOfExp-rightCol img {width: 100%;}
+
+	/* Home Case Studies Section */
+	.homeCaseStudies-col {flex: 0 0 100%; max-width: 100%;}
+	.homeCaseStudies-slider {margin-bottom: 35px; padding-bottom: 40px;}
+	.homeCaseStudies-section button.slick-arrow {width: 30px; height: 30px; background-size: 7px !important;}
+	.homeCaseStudies-section button.slick-next.slick-arrow {left: 40px;}
+	.homeOurClientsSay-itemBox {max-width: 100%;}
+	.homeOurClientsSay-slider {margin-bottom: 0px !important;}
+
+	/* Our Successful Project Section */
+	.ourSuccessfulProj-section {padding-top: 35px; padding-bottom: 35px;}
+	.ourSuccessfulProj-inner {display: block; text-align: center;}
+	.ourSuccessfulProj-leftBox {padding-right: 0px;}
+	.startProjBtn {display: block; text-align: center; justify-content: normal; margin-top: 15px;}
+
+	.latestBlogNews-wrap .slick-track {padding-top: 20px;}
+	.latestBlogNews-wrap.slick-slider .slick-track .item {margin-right: 10px;}
+	.latestBlogNews-contBox {padding: 15px;}
+
+	/* Footer Section */
+	.footer-wrapper:before, .footer-wrapper:after {width: 20px;}
+	.footer-topWrap {padding-top: 35px; padding-bottom: 20px;}
+	.footer-bottomWrap {padding-bottom: 35px;}
+	.footer-bottomWrap {margin-top: 0px; border-top: 1px solid #edf7ff; padding-top: 15px;}
+	.footer-col-6 {flex: 0 0 100%; max-width: 100%;}
+	.footer-bottomWrap .order-2 {order: unset;}
+	.footer-bottomNav {text-align: center;}
+	.footer-copyright {text-align: center; margin-top: 10px;}
+
+	/* About Us page Style */
+	.innerPageTop-section {padding-top: 35px; padding-bottom: 35px;}
+	.da-col-6 {flex: 0 0 100%; max-width: 100%;}
+	.innerPageTop-leftBox {margin-bottom: 25px;}
+	.innerPageTop-leftBox img {width: 100%;}
+	.page-title {font-size: 20px; margin-bottom: 10px;}
+	.innerPageTop-leftBox .page-HD {font-size: 30px; line-height: 40px;}
+	.aboutUs-yearOfExp-section .awardsNo-list ul {grid-template-columns: repeat(2, 1fr);}
+	.whyChooseUs-pointsList {margin-bottom: 30px;}
+
+	/* Services Page */
+	.servicesList-boxes {grid-template-columns: repeat(1, 1fr); gap: 30px;}
+	.services-title {font-size: 24px; line-height: 40px;}
+	.whyHireUs-contBox {margin-top: 25px;}
+	.whyHireUs-contBox .section-HD {margin-bottom: 10px;}
+
+	/* Blog Listing Page */
+	.innerPageTop-leftBox .page-HD br {display: none;}
+	.blogPostListBoxes {grid-template-columns: repeat(2, 1fr);}
+
+	.blogDetails-leftBox {flex: 0 0 100%; max-width: 100%; padding-right: 0px; margin-bottom: 35px;}
+	.blogDetails-rightBox {flex: 0 0 100%; max-width: 100%;}
+	.relatedBlogs-listWrap {padding-left: 15px; padding-right: 15px;}
+	.relatedBlogs-listWrap ul {display: flex; flex-wrap: wrap; margin-left: -15px; margin-right: -15px; justify-content: space-between;}
+	.relatedBlogs-listWrap ul li {flex: 0 0 calc(50% - 10px); max-width: calc(50% - 10px);}
+
+	/*	Location Page Style */
+	.getInTouch-formBox {margin-bottom: 35px;}
+	.addressContactNo-boxes ul {grid-template-columns: repeat(1, 1fr); margin-bottom: 35px; gap: 15px;}
+
+	.sub-HD {font-size: 20px; margin-bottom: 10px;}
+}
+
+@media (max-width: 575px) {
+	.home-topSection-HD {font-size: 35px; line-height: 45px;}
+
+	.weWorkMore-listWrapper ul {grid-template-columns: repeat(1, 1fr); margin-top: 30px;}
+	.weWorkMore-imageBox {height: auto;}
+	.weWorkMore-listWrapper ul li {margin-bottom: 25px;}
+	.weWorkMore-listWrapper ul li:last-child {margin-bottom: 0px;}
+
+	.latestBlogNews-imageBox img {width: 100%;}
+	.homeOurClientsSay-itemBox {padding: 15px;}
+
+	/* Footer Section */
+	.footer-col {flex: 0 0 100%; max-width: 100%; margin-bottom: 25px;}
+	.footer-col:last-child .footer-box {padding-left: 0px;}
+
+	/* Services Page */
+	.bestSolutionList-section .section-HD br {display: none;}
+
+	/* Blog Listing Page */
+
+	.blogPost-infoBox {margin-bottom: 10px;}
+	.blogPost-userInfo {margin-right: 0px; flex: 0 0 100%; max-width: 100%;}
+	.blogPost-dateInfo {flex: 0 0 100%; max-width: 100%; padding-left: 42px;}
+	.blogPostListBoxes {grid-template-columns: repeat(1, 1fr);}
+	.latestBlogNews-wrap.slick-slider .slick-track .item {margin-right: 0px;}
+
+	/* Privacy Policy Page */ 
+	.page-HD {font-size: 35px; line-height: 45px;}
+}
+
+@media (max-width: 479px) {  
+	.home-topRigth-section {padding-right: 0px; padding-left: 0px;}
+	.home-topRigth-imageBox {max-width: 230px;}
+	svg.lightBlue-rectangleShape {left: -40px; max-height: 170px;}
+	svg.darkBlue-rectangleShape {max-height: 120px; right: -40px;}
+
+	.ourBestServices-boxListWrap {grid-template-columns: repeat(1, 1fr);}
+
+	.relatedBlogs-listWrap {padding-left: 0px; padding-right: 0px;}
+	.relatedBlogs-listWrap ul {display: flex; flex-wrap: wrap; margin-left: 0px; margin-right: 0px; justify-content: space-between;}
+	.relatedBlogs-listWrap ul li {flex: 0 0 100%; max-width: 100%; padding: 10px 0px;}
+}
+
+@media(min-width: 992px) {
+	.container {max-width: 990px;}
+
+	.weWorkMore-imageBox {width: 310px; height: 188px;}
+}
+
+@media(min-width: 1200px) {
+	.container {max-width: 1200px;}
+
+	.weWorkMore-imageBox {width: 363px; height: 220px;}
+}
+
+@media(min-width: 1441px) {
+	.container {max-width: 1310px;}
+
+	.weWorkMore-imageBox {width: 399px; height: 242px;}
+}

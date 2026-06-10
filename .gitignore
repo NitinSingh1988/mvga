@@ -1,0 +1,10 @@
+uploads/
+cache/
+upgrade/
+
+*.zip
+*.sql
+*.log
+
+.DS_Store
+Thumbs.db
